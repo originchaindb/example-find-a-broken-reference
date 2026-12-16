@@ -1,0 +1,17 @@
+[
+  {
+    "id": "A",
+    "site": "Hill",
+    "parent_site": null
+  },
+  {
+    "id": "B",
+    "site": "River",
+    "parent_site": "Hill"
+  },
+  {
+    "id": "C",
+    "site": "Dune",
+    "parent_site": "Wood"
+  }
+]

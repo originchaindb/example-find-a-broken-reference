@@ -1,6 +1,6 @@
 # Find a broken reference
 
-**Camping equipment** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3110) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-a-broken-reference)
+**Camping equipment** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3110)
 
 **Where does the trail directory stop making sense?** A campsite guide links each site to a nearby meeting point. A missing destination can leave a visitor with an instruction they can't follow.
 
